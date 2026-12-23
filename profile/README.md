@@ -56,6 +56,5 @@ Public release notes and version history for Drecov are published in **[PandaOff
 - **Website:** [www.pandaoffice.com](https://www.pandaoffice.com)
 - **Email:** [dev@pandaoffice.com](mailto:dev@pandaoffice.com)
 - **Support:** [support.pandaoffice.com](https://support.pandaoffice.com/support/contact)
-- **Headquarters:** Room 63, 7th Floor, Wan Lee Commercial Building, 7-9 Austin Road, Tsim Sha Tsui, Kowloon, Hong Kong
 
 <p align="center"><sub>© PandaOffice Limited. All rights reserved.</sub></p>

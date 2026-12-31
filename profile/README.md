@@ -58,4 +58,9 @@ Follow verified PandaOffice channels or reach our support team privately:
 
 ## Featured Repositories
 
-- 📦 **[PandaOffice/drecov-releases](https://github.com/PandaOffice/drecov-releases)** — Official Drecov Data Recovery installers (`Windows v2.1.5.0` & `macOS v1.0.0.1`), `SHA-256` verification, release changelogs, and multilingual guides.
+| Repository | Focus | License |
+| :--- | :--- | :--- |
+| 📦 **[PandaOffice/drecov-releases](https://github.com/PandaOffice/drecov-releases)** | Official Drecov Data Recovery installers (`Win v2.1.5.0` · `Mac v1.0.0.1`), `SHA-256` checksums, and 11-language product guides. | Commercial Releases |
+| 📘 **[PandaOffice/data-recovery-guide](https://github.com/PandaOffice/data-recovery-guide)** | 12 practical, verifiable technical guides covering Windows/macOS recovery, SD/USB triage, SSD `TRIM`, and file-system fundamentals. | `CC-BY-4.0` |
+| 🤖 **[PandaOffice/drecov-skills](https://github.com/PandaOffice/drecov-skills)** | 7 safety-first `SKILL.md` agent modules for AI coding &amp; desktop assistants (Claude Code, Codex, Cursor, Antigravity). | `MIT` |
+| 🔍 **[PandaOffice/file-signature-checker](https://github.com/PandaOffice/file-signature-checker)** | Zero-upload offline browser &amp; Node.js CLI utility for inspecting 64-byte file headers and detecting SSD `TRIM` zeroed blocks. | `MIT` |

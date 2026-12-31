@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 176" width="588" height="176">
+  <rect x="1" y="1" width="586" height="174" rx="16" fill="#0F172A" stroke="#1E3A8A" stroke-width="1.4"/>
+  <rect x="26" y="28" width="52" height="52" rx="14" fill="#2E1065"/><polygon points="47,45 47,63 62,54" fill="#8B5CF6"/>
+  <text x="94" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">Gifify · Animated GIF Creator</text>
+  <text x="94" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" fill="#94A3B8">Record, convert, resize, and share smooth</text>
+  <text x="94" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" fill="#94A3B8">animated GIFs from video clips in seconds.</text>
+  <text x="94" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#60A5FA">Explore Gifify →</text>
+</svg>

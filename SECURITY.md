@@ -6,7 +6,7 @@ PandaOffice takes binary integrity, data safety, and user privacy seriously acro
 
 Only download PandaOffice installers from verified PandaOffice domains or this official GitHub organization:
 
-- **Official Websites:** `https://www.pandaoffice.com/` · `https://drecov.pandaoffice.com/` · `https://repair.pandaoffice.com/` · `https://gif.pandaoffice.com/`
+- **Official Website:** `https://www.pandaoffice.com/`
 - **Official GitHub Releases:** `https://github.com/PandaOffice/drecov-releases/releases`
 
 Do **not** run cracked builds, third-party repacks, or unofficial mirrors, which frequently bundle adware or tamper with disk-access routines.

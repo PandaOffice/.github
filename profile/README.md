@@ -23,13 +23,16 @@
   <a href="https://repair.pandaoffice.com/?utm_source=github&utm_medium=referral&utm_campaign=drecov&utm_content=organization_profile">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/card-drepair-dark.svg">
-      <img src="assets/card-drepair-light.svg" width="49%" alt="Drepair — Repair corrupted files and restore their usability.">
+      <img src="assets/card-drepair-light.svg" width="100%" alt="Drepair — Repair corrupted videos, photos, documents, and audio files.">
     </picture>
-  </a>&nbsp;
+  </a>
+</p>
+
+<p align="center">
   <a href="https://gif.pandaoffice.com/?utm_source=github&utm_medium=referral&utm_campaign=drecov&utm_content=organization_profile">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/card-gifify-dark.svg">
-      <img src="assets/card-gifify-light.svg" width="49%" alt="Gifify — Create and manage animated GIFs with ease.">
+      <img src="assets/card-gifify-light.svg" width="100%" alt="Gifify — Capture magic, frame by frame. Animated GIF Maker.">
     </picture>
   </a>
 </p>
